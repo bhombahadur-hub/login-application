@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #292d32;
+  background: #eef1f5;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #d9dee6;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(32, 45, 64, 0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 6px;
+  background: #e86b32;
+  color: white;
+  font-size: 23px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.brand h1 {
+  margin: 0;
+  color: #252a31;
+  font-size: 17px;
+  letter-spacing: 1.2px;
+}
+
+.brand-caption {
+  margin: 4px 0 0;
+  color: #79818c;
+  font-size: 12px;
+}
+
+.welcome {
+  margin: 26px 0 22px;
+}
+
+.welcome h2 {
+  margin: 0 0 7px;
+  font-size: 24px;
+}
+
+.welcome p {
+  margin: 0;
+  color: #6d7580;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 0 0 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  height: 44px;
+  margin-bottom: 18px;
+  padding: 0 12px;
+  border: 1px solid #cbd1da;
+  border-radius: 5px;
+  background: #fff;
+  color: #292d32;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #9aa1aa;
+}
+
+input:focus {
+  border-color: #3976b9;
+  outline: 3px solid rgba(57, 118, 185, 0.15);
+}
+
+button {
+  min-height: 45px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: 5px;
+  background: #e86b32;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d95d25;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(57, 118, 185, 0.35);
+  outline-offset: 2px;
+}
+
+.login-message {
+  min-height: 18px;
+  margin: 10px 0 0;
+  color: #b42318;
+  font-size: 13px;
+}
+
+.demo-info {
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid #e4e8ee;
+  border-radius: 5px;
+  background: #f7f8fa;
+  color: #626b76;
+  font-size: 12px;
+}
+
+.demo-info p {
+  margin: 4px 0;
+}
+
+.demo-info .demo-title {
+  margin-bottom: 8px;
+  color: #343a42;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.demo-info strong {
+  color: #343a42;
+}
+
+footer {
+  margin-top: 20px;
+  color: #8b929c;
+  font-size: 11px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+}

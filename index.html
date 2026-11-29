@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+    <section class="login-card" aria-labelledby="brand">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">B</div>
+        <div>
+          <h1 id="brand">BOMBY'S PRACTICE PROJECT</h1>
+          <p class="brand-caption">A hands-on project covering development, QA/UAT, Playwright automation, GitHub, and Jenkins CI.</p>
+        </div>
+      </header>
+
+      <div class="welcome">
+        <h2>Welcome back</h2>
+        <p>Sign in to continue to your account.</p>
+      </div>
+
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input
+          id="username"
+          name="username"
+          type="text"
+          placeholder="Enter your username"
+          autocomplete="username"
+        >
+
+        <label for="password">Password</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+        >
+
+        <button type="submit">Sign in</button>
+
+        <p id="login-message" class="login-message" aria-live="polite"></p>
+      </form>
+
+      <div class="demo-info">
+        <p class="demo-title">Demo credentials</p>
+        <p>Username: <strong>username_bomby</strong></p>
+        <p>Password: <strong>password_bomby</strong></p>
+      </div>
+
+      <footer>
+        <p>For practice and testing purposes only.</p>
+      </footer>
+    </section>
+  </main>
+    <script src="app.js"></script>
+</body>
+</html>

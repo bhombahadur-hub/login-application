@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <span class="brand-mark">P</span>
+      <span>QA LOGIN PRACTICE</span>
+    </a>
+    <button id="logout-button" class="logout-button" type="button">Log out</button>
+  </header>
+
+  <main class="dashboard">
+    <section class="welcome">
+      <p class="eyebrow">PRACTICE STORE</p>
+      <h1>Welcome, <span id="dashboard-username">standard_user</span>!</h1>
+      <p>You’re signed in. This is your practice dashboard.</p>
+    </section>
+
+    <section class="cards" aria-label="Dashboard summary">
+      <article class="card">
+        <span class="card-icon">🛍️</span>
+        <h2>Products</h2>
+        <p>Browse the practice catalog.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-icon">📦</span>
+        <h2>Orders</h2>
+        <p>Your order activity will appear here.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-icon">👤</span>
+        <h2>Account</h2>
+        <p>Manage your practice account.</p>
+      </article>
+    </section>
+
+    <p class="note">This dashboard is for learning and testing purposes only.</p>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
